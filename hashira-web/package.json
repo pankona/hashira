@@ -19,15 +19,15 @@
     "@types/styled-components": "^5.1.34",
     "@types/uuid": "^11.0.0",
     "@vitejs/plugin-react": "^4.6.0",
-    "ansi-regex": "6.4.0",
-    "firebase-tools": "^15.31.0",
+    "ansi-regex": "6.6.0",
+    "firebase-tools": "^15.37.0",
     "react-router-dom": "^7.6.3",
     "reload": "^3.4.3",
     "styled-components": "^5.3.11",
     "styled-normalize": "^8.1.1",
     "ts-node": "^10.9.2",
     "typescript": "7.0.2",
-    "vite": "^6.4.4"
+    "vite": "^6.4.6"
   },
   "dependencies": {
     "@types/react": "^19.1.8",
@@ -35,7 +35,7 @@
     "firebase": "^12.19.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "uuid": "^14.0.2"
+    "uuid": "^14.0.3"
   },
   "resolutions": {
     "pac-resolver": "^5.0.0"
